@@ -21,6 +21,24 @@
 | 占位符完整性 | 160 条含 `{ $var }` 的条目，变量集合 100% 保留（脚本校验） |
 | Fluent 选择器 | 25 条 `{ $n -> [one] … *[other] … }` 已译，结构保留 |
 
+## 字体二选一（效果对比）
+
+OpenRA 自带 FreeSans 无 CJK 字形，必须换字体。仓库带两种方案，用脚本一键切换：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\tools\font-select.ps1 -Font YaHei   # 微软雅黑（默认，字形更圆润）
+powershell -ExecutionPolicy Bypass -File .\tools\font-select.ps1 -Font SimHei  # 黑体（更紧凑，按钮更不挤）
+```
+
+![字体对比](docs/screenshots/font-compare.jpg)
+
+| | 黑体 SimHei | 微软雅黑 Microsoft YaHei |
+|---|---|---|
+| 字重 | 均匀、紧凑 | 略宽、圆润 |
+| 按钮占用 | 更省空间 | 长词可能贴边 |
+| 文件 | `simhei.ttf` 9.3 MB | `msyh.ttc` 18.8 MB |
+| 适用 | 小分辨率、密集 UI | 1080p 以上、追求观感 |
+
 ## 安装
 
 需要先装好 OpenRA 并至少启动过一次（会下载原版素材）。

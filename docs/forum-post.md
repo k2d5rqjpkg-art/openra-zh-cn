@@ -38,12 +38,21 @@ Fonts:
 **安装**
 
 ```powershell
-git clone <repo>
+git clone https://github.com/k2d5rqjpkg-art/openra-zh-cn.git
 cd openra-zh-cn
 powershell -ExecutionPolicy Bypass -File .\tools\apply-cn.ps1
 ```
 
 脚本会备份原文件、复制字体、改 6 个 mod.yaml、改写 39 个 .ftl，不联网，约 3 秒。重启游戏生效。
+
+**字体可选**
+
+我同时对比了黑体与微软雅黑，仓库里带了切换脚本，效果见 `docs/screenshots/font-compare.jpg`：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\tools\font-select.ps1 -Font YaHei   # 微软雅黑（默认）
+powershell -ExecutionPolicy Bypass -File .\tools\font-select.ps1 -Font SimHei  # 黑体
+```
 
 **已知限制**
 
