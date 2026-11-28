@@ -1,0 +1,168 @@
+{
+  "target": "OpenRA release-20250330",
+  "generated_at": "2026-11-28",
+  "totals": {
+    "files": 39,
+    "keys": 4081,
+    "translated": 3522,
+    "percent": 86.3
+  },
+  "files": {
+    "mods\\cnc\\fluent\\campaign.ftl": {
+      "keys": 15,
+      "zh": 12
+    },
+    "mods\\cnc\\fluent\\chrome.ftl": {
+      "keys": 542,
+      "zh": 501
+    },
+    "mods\\cnc\\fluent\\cnc.ftl": {
+      "keys": 3,
+      "zh": 3
+    },
+    "mods\\cnc\\fluent\\hotkeys.ftl": {
+      "keys": 7,
+      "zh": 7
+    },
+    "mods\\cnc\\fluent\\lua.ftl": {
+      "keys": 76,
+      "zh": 76
+    },
+    "mods\\cnc\\fluent\\rules.ftl": {
+      "keys": 437,
+      "zh": 365
+    },
+    "mods\\cnc\\maps\\nod06a\\map.ftl": {
+      "keys": 8,
+      "zh": 6
+    },
+    "mods\\cnc\\maps\\nod06b\\map.ftl": {
+      "keys": 8,
+      "zh": 6
+    },
+    "mods\\cnc-content\\fluent\\chrome.ftl": {
+      "keys": 7,
+      "zh": 7
+    },
+    "mods\\common\\fluent\\chrome.ftl": {
+      "keys": 440,
+      "zh": 419
+    },
+    "mods\\common\\fluent\\common.ftl": {
+      "keys": 781,
+      "zh": 628
+    },
+    "mods\\common\\fluent\\hotkeys.ftl": {
+      "keys": 170,
+      "zh": 169
+    },
+    "mods\\common\\fluent\\rules.ftl": {
+      "keys": 39,
+      "zh": 26
+    },
+    "mods\\common-content\\fluent\\chrome.ftl": {
+      "keys": 11,
+      "zh": 11
+    },
+    "mods\\common-content\\fluent\\content.ftl": {
+      "keys": 1,
+      "zh": 1
+    },
+    "mods\\d2k\\fluent\\campaign.ftl": {
+      "keys": 11,
+      "zh": 8
+    },
+    "mods\\d2k\\fluent\\chrome.ftl": {
+      "keys": 106,
+      "zh": 84
+    },
+    "mods\\d2k\\fluent\\d2k.ftl": {
+      "keys": 3,
+      "zh": 3
+    },
+    "mods\\d2k\\fluent\\hotkeys.ftl": {
+      "keys": 8,
+      "zh": 8
+    },
+    "mods\\d2k\\fluent\\lua.ftl": {
+      "keys": 89,
+      "zh": 89
+    },
+    "mods\\d2k\\fluent\\rules.ftl": {
+      "keys": 298,
+      "zh": 233
+    },
+    "mods\\d2k-content\\fluent\\chrome.ftl": {
+      "keys": 6,
+      "zh": 6
+    },
+    "mods\\ra\\fluent\\campaign.ftl": {
+      "keys": 38,
+      "zh": 31
+    },
+    "mods\\ra\\fluent\\chrome.ftl": {
+      "keys": 104,
+      "zh": 82
+    },
+    "mods\\ra\\fluent\\hotkeys.ftl": {
+      "keys": 7,
+      "zh": 7
+    },
+    "mods\\ra\\fluent\\lua.ftl": {
+      "keys": 271,
+      "zh": 270
+    },
+    "mods\\ra\\fluent\\ra.ftl": {
+      "keys": 3,
+      "zh": 3
+    },
+    "mods\\ra\\fluent\\rules.ftl": {
+      "keys": 523,
+      "zh": 405
+    },
+    "mods\\ra\\maps\\allies-02\\map.ftl": {
+      "keys": 8,
+      "zh": 6
+    },
+    "mods\\ra\\maps\\allies-04\\map.ftl": {
+      "keys": 8,
+      "zh": 6
+    },
+    "mods\\ra\\maps\\allies-05a\\map.ftl": {
+      "keys": 8,
+      "zh": 6
+    },
+    "mods\\ra\\maps\\bomber-john\\map.ftl": {
+      "keys": 12,
+      "zh": 9
+    },
+    "mods\\ra\\maps\\drop-zone\\map.ftl": {
+      "keys": 1,
+      "zh": 1
+    },
+    "mods\\ra\\maps\\drop-zone-battle-of-tikiaki\\map.ftl": {
+      "keys": 1,
+      "zh": 1
+    },
+    "mods\\ra\\maps\\drop-zone-w\\map.ftl": {
+      "keys": 1,
+      "zh": 1
+    },
+    "mods\\ra\\maps\\fort-lonestar\\map.ftl": {
+      "keys": 16,
+      "zh": 13
+    },
+    "mods\\ra\\maps\\oil-spill\\map.ftl": {
+      "keys": 1,
+      "zh": 1
+    },
+    "mods\\ra\\maps\\top-o-the-world\\map.ftl": {
+      "keys": 3,
+      "zh": 2
+    },
+    "mods\\ra-content\\fluent\\chrome.ftl": {
+      "keys": 10,
+      "zh": 10
+    }
+  }
+}
