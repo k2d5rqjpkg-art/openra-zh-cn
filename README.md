@@ -86,3 +86,10 @@ tools/          apply-cn.ps1 与翻译脚本（可复用到别的 Fluent 项目�
 docs/           给上游的 issue/PR 草稿（说明字体坑与语言开关缺失）
 manifest.json   逐文件 keys / 已译数 / 覆盖率
 ```
+
+## 相关讨论 / Community posts
+
+- 上游 issue（官方 Translation support 线程，我贴了字体与覆盖率数据）：
+  https://github.com/OpenRA/OpenRA/issues/10475#issuecomment-7246751887
+- 中文社区宣传稿（可直接粘）：`docs/community-post-tieba.txt`（贴吧口播版）、`docs/community-post-bilibili.txt`（专栏/公众号版）
+- 英文论坛稿：`docs/forum-post.txt`
